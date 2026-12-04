@@ -15,11 +15,10 @@ const Projects = () => {
       title: 'Claude Code',
       description: 'Own implementation of a Claude Code CLI tool.',
       extendedDescription: 'A custom command-line interface tool that gives you a powerful AI assistant in your terminal. Like the original, it helps you understand your codebase, write code, run commands, and accomplish tasks directly from the command line.',
-      technologies: ['Python', 'Langgraph', 'Context Management', 'Chunking', 'Docling', 'Typer'],
-      image: '/images/projects/claude-code.jpg',
+      technologies: ['Python', 'LangGraph', 'Context Management', 'Chunking', 'Docling', 'Typer'],
       color: 'from-amber-600 to-orange-700',
       features: [
-        'Advanced concepts of context engenineering',
+        'Advanced concepts of context engineering',
         'Terminal UI',
         'Multi agent system',
         'Command Execution',
@@ -29,18 +28,16 @@ const Projects = () => {
     {
       title: 'Personal iOS & macOS Assistant (J.A.R.V.I.S. Inspired)',
       description: 'A personal AI assistant for iOS and macOS, inspired by J.A.R.V.I.S. from Iron Man, implementing unique fusion graph technology.',
-      // NOTE: The German text described an E-Commerce shop here. I translated it, but you might want to write a description about the AI instead.
-      extendedDescription: 'This platform offers a complete solution with modern design, responsive layout, and optimized performance. The integration of Stripe enables secure payment processing.',
-      technologies: ["Python", "Swift", "Kubernetes", "Docker", "ChromaDB", "Docker"],
-      image: '/images/projects/ecommerce.jpg',
+      extendedDescription: 'An assistant that works across iOS and macOS. It creates mails, calendar events and reminders, searches the files and apps on your Mac, and can be used by voice. Its knowledge is organised in a fusion graph, a data structure I designed myself.',
+      technologies: ["Python", "Swift", "Kubernetes", "Docker", "ChromaDB"],
       color: 'from-blue-500 to-purple-600',
       features: [
         'Creating Mails, Calendar Events, Reminders',
-        'Acess to all files on your Mac',
+        'Access to all files on your Mac',
         'Enabling a faster file or app search than apple Spotlight',
-        'Implementing an Sign in with Apple',
+        'Sign in with Apple',
         'Full end to end encryption',
-        'Fusion Graph technology - Implementing an own datastructure',
+        'Fusion Graph technology - a custom data structure',
         'Voice Mode'
       ]
     },
@@ -50,7 +47,6 @@ const Projects = () => {
       extendedDescription: 'This project demonstrates an advanced NLP pipeline developed entirely from scratch in PyTorch. The system orchestrates two parallel neural networks: 1. An Intent Classifier determines the user\'s goal. 2. A Sentiment Analyzer evaluates emotional coloring (Positive/Negative). A central logic layer (Inference Engine) fuses these results to dynamically generate context-sensitive and empathic responses from a JSON profile. The backend is high-performance, built with "uv" and fully deployable via Docker.',
       technologies: ['Python', 'PyTorch', 'FastAPI', 'NLTK', 'Docker', 'uv', 'React', 'Tailwind CSS'],
       github: 'https://github.com/informatikRocks/IntentChatBot',
-      image: '/images/projects/chatbot-architecture.jpg',
       color: 'from-purple-600 to-indigo-700',
       features: [
         'Dual-Model Architecture (Intent & Sentiment)',
@@ -65,8 +61,6 @@ const Projects = () => {
       description: 'Training a custom neural network for food classification',
       extendedDescription: 'A custom neural network built and trained entirely from scratch using PyTorch. This project served as a hands-on educational deep dive to master the core concepts of machine learning, covering data preparation, model architecture design, training loops, and evaluation. The model is served via a FastAPI backend and integrated with a React frontend for seamless image uploads and predictions.',
       technologies: ["Python", "PyTorch", "FastAPI", "React", "Tailwind CSS"],
-      github: 'https://github.com/username/food-identifier-pytorch',
-      image: '/images/projects/food-identifier.jpg',
       color: 'from-orange-500 to-red-600',
       features: [
         'Custom PyTorch Architecture',
@@ -80,7 +74,6 @@ const Projects = () => {
       description: 'Python tool for visualizing company structures. Generates editable PowerPoint slides directly from text descriptions.',
       extendedDescription: 'Development of a Python solution that converts textual hierarchy data into visual organizational charts. A key feature is the custom-engineered XML logic that creates "real" connector arrows in PowerPoint, ensuring connections remain intact when elements are moved.',
       technologies: ['Python', 'XML', 'PowerPoint API', 'Data Parsing'],
-      image: '/images/projects/company-viz.jpg',
       color: 'from-emerald-500 to-green-600',
       features: [
         'Text-to-Visual Conversion',
@@ -94,8 +87,6 @@ const Projects = () => {
       description: 'Hardware-software interface for controlling a self-built organ via Raspberry Pi.',
       extendedDescription: 'A 6-month practical project: A Raspberry Pi hosts a PHP/Apache interface acting as a bridge. It enables seamless real-time communication between a digital web interface/keyboard and the physical mechanics of the organ.',
       technologies: ['PHP', 'Apache', 'Raspberry Pi'],
-      github: '',
-      image: '/images/projects/organ-control.jpg',
       color: 'from-purple-500 to-indigo-600',
       features: [
         'Hardware Control',
@@ -109,7 +100,6 @@ const Projects = () => {
       description: 'Backend development for climate data as part of the MINT Academy Berchtesgaden.',
       extendedDescription: 'Development of a robust server within a 5-day sprint phase. The software receives and processes sensor data via the MQTT protocol and serves as the interface between hardware sensors and data storage.',
       technologies: ['Java', 'Eclipse Mosquitto', 'IoT'],
-      image: '/images/projects/weather-station.jpg',
       color: 'from-orange-500 to-amber-600',
       features: [
         'MQTT Message Broker',
@@ -118,14 +108,11 @@ const Projects = () => {
         'Sensor Data Processing'
       ]
     },
-
-    // --- ADDITIONAL PROJECT FOR TESTING (To make button appear) ---
     {
       title: 'Business Resource Manager',
       description: 'Comprehensive Java application for corporate management, inventory control, and personnel time tracking.',
       extendedDescription: 'A complete ERP (Enterprise Resource Planning) system developed in Java. The software offers a secure login system for various user roles. The core feature is intelligent inventory management: The system monitors stock in real-time and sends automatic notifications when items run low and need reordering. Additionally, a digital punch-clock system is integrated for employees to record their working hours.',
       technologies: ['Java'],
-      image: '/images/projects/java-erp.jpg',
       color: 'from-blue-600 to-indigo-700',
       features: [
         'Login System',

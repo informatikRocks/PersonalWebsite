@@ -1,19 +1,23 @@
+// A tile is hidden while its value is empty.
+const LINKEDIN_URL = 'https://www.linkedin.com/in/simon-lelonek-182a57358/';
+const EMAIL = '';
+
 const Contact = () => {
   return (
     <section className="mx-auto max-w-5xl px-6 py-16">
       <h2 className="text-3xl font-bold text-center mb-12 text-white">
-        Kontakt
+        Contact
       </h2>
       
       <div className="max-w-2xl mx-auto">
         <p className="text-lg text-gray-300 text-center mb-8">
-          Lass uns in Kontakt treten! Du findest mich auf folgenden Plattformen:
+          Let's get in touch! You can find me here:
         </p>
         
         <div className="flex justify-center items-center gap-8">
-          {/* LinkedIn - Links */}
+          {LINKEDIN_URL && (
           <a
-            href="https://linkedin.com/in/DEIN-LINKEDIN-USERNAME"
+            href={LINKEDIN_URL}
             target="_blank"
             rel="noopener noreferrer"
             className="group flex flex-col items-center gap-3 p-6 rounded-lg bg-gray-800 hover:bg-gray-700 transition-all duration-300 hover:scale-105"
@@ -23,10 +27,11 @@ const Contact = () => {
             </svg>
             <span className="text-gray-300 group-hover:text-blue-400 font-medium transition-colors">LinkedIn</span>
           </a>
+          )}
 
-          {/* GitHub - Mitte */}
+          {/* GitHub */}
           <a
-            href="https://github.com/DEIN-USERNAME"
+            href="https://github.com/informatikRocks"
             target="_blank"
             rel="noopener noreferrer"
             className="group flex flex-col items-center gap-3 p-6 rounded-lg bg-gray-800 hover:bg-purple-700 transition-all duration-300 hover:scale-105"
@@ -37,9 +42,10 @@ const Contact = () => {
             <span className="text-gray-300 group-hover:text-white font-medium transition-colors">GitHub</span>
           </a>
 
-          {/* Mail Fake-Widget - Rechts */}
-          <div
-            className="group flex flex-col items-center justify-center p-6 w-[110px] h-[116px] rounded-lg bg-gray-800 hover:bg-gray-700 cursor-pointer transition-all duration-300 hover:scale-105"
+          {EMAIL && (
+          <a
+            href={`mailto:${EMAIL}`}
+            className="group flex flex-col items-center gap-3 p-6 rounded-lg bg-gray-800 hover:bg-gray-700 cursor-pointer transition-all duration-300 hover:scale-105"
           >
             <svg 
               className="w-12 h-12 text-gray-300 group-hover:text-blue-400 transition-colors" 
@@ -50,7 +56,9 @@ const Contact = () => {
             >
               <path strokeLinecap="round" strokeLinejoin="round" d="M21.75 6.75v10.5a2.25 2.25 0 01-2.25 2.25h-15a2.25 2.25 0 01-2.25-2.25V6.75m19.5 0A2.25 2.25 0 0019.5 4.5h-15a2.25 2.25 0 00-2.25 2.25m19.5 0v.243a2.25 2.25 0 01-1.07 1.916l-7.5 4.615a2.25 2.25 0 01-2.36 0L3.32 8.91a2.25 2.25 0 01-1.07-1.916V6.75" />
             </svg>
-          </div>
+            <span className="text-gray-300 group-hover:text-blue-400 font-medium transition-colors">Email</span>
+          </a>
+          )}
         </div>
       </div>
     </section>
