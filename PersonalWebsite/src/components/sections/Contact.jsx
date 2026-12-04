@@ -1,6 +1,4 @@
-// A tile is hidden while its value is empty.
-const LINKEDIN_URL = 'https://www.linkedin.com/in/simon-lelonek-182a57358/';
-const EMAIL = '';
+import { EMAIL, GITHUB_URL, LINKEDIN_URL } from '../../links';
 
 const Contact = () => {
   return (
@@ -31,7 +29,7 @@ const Contact = () => {
 
           {/* GitHub */}
           <a
-            href="https://github.com/informatikRocks"
+            href={GITHUB_URL}
             target="_blank"
             rel="noopener noreferrer"
             className="group flex flex-col items-center gap-3 p-6 rounded-lg bg-gray-800 hover:bg-purple-700 transition-all duration-300 hover:scale-105"
