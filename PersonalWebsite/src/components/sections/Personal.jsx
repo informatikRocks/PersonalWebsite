@@ -16,7 +16,7 @@ const Personal = () => {
               <img
                 src={tumLogo}
                 alt="TUM Logo"
-                className="w-24 h-24 object-contain bg-white/10 rounded-xl p-3"
+                className="w-24 h-24 object-contain bg-white rounded-xl"
               />
             </div>
             <div className="flex-1 text-center md:text-left">
@@ -35,10 +35,6 @@ const Personal = () => {
       </div>
 
       <div className="max-w-3xl mx-auto text-center mb-12">
-        <p className="text-lg text-gray-300 mb-6">
-          Hi! I'm Simon, an Information Systems student at TUM with a passion for modern software development and innovative technologies.
-        </p>
-
         <p className="text-lg text-gray-300 mb-10">
           When I'm not coding, I find balance in movement, books, and new places. I love projects that spark curiosity and break routines.
         </p>
